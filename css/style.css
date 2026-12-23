@@ -848,15 +848,18 @@ width: 100%;
 
 .team-info10 .a-sec10{
     text-decoration: none;
-background-color: rgb(245, 209, 215);
+/* background-color: rgb(245, 209, 215); */
 /* border: 2px solid pink; */
 border-radius: 2px;
-
+font-weight: 900;
+font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .img-sec10 , .icon-team10-ul{
     padding-top: 20px;
     position: relative;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
 }
 .icon-team10-ul li{
     display: inline;
